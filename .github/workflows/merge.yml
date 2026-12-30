@@ -1,7 +1,7 @@
 name: Merge Vocabulary
 on:
   push:
-    branches: [ main ] # укажите master, если у вас основная ветка называется так
+    branches: [ main ] # поменяйте на master, если ветка называется так
 
 jobs:
   merge:
@@ -10,13 +10,12 @@ jobs:
       contents: write
     steps:
       - uses: actions/checkout@v4
-      - name: Combine all md files
+      - name: List all words
         run: |
           rm -f vocabulary.txt
-          find . -name "*.md" ! -name "README.md" | sort | while read f; do
-            echo "=== ${f#./} ===" >> vocabulary.txt
-            cat "$f" >> vocabulary.txt
-            echo -e "\n" >> vocabulary.txt
+          find . -type f -name "*.md" ! -name "README.md" | LC_ALL=C.UTF-8 sort | while IFS= read -r f; do
+            clean="${f#./}"
+            echo "${clean%.md}" >> vocabulary.txt
           done
       - name: Commit combined file
         run: |

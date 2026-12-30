@@ -1,0 +1,169 @@
+=== få/få (noun).md ===
+---
+date: 2026-12-16
+study_day: 2
+pos: noun
+topics: []
+synonyms: []
+forms: ""
+---
+# få (noun)
+
+**Вимова:** 
+![[få_noun_audio.mp3]]
+
+**Форми слова:** 
+
+---
+**Переклад (і відтінок значення):** вівця
+**Мій приклад:** 
+
+
+=== få/få (verb).md ===
+---
+date: 2026-12-16
+study_day: 2
+pos: verb
+topics: []
+synonyms: []
+forms: "-r, fik, -et"
+---
+# få (verb)
+
+**Вимова:** 
+![[få_verb_audio.mp3]]
+
+**Форми слова:** *-r, fik, -et*
+
+---
+**Переклад (і відтінок значення):** отримувати
+**Мій приклад:** 
+
+
+=== sige.md ===
+---
+date: 2026-12-16
+study_day: 2
+pos: verb
+topics: []
+synonyms: []
+forms: -r sadge sagt
+---
+# sige (verb)
+
+**Вимова:** 
+![[siger_verb_audio.mp3]]
+
+**Форми слова:** *-r sadge sagt*
+
+---
+**Переклад (і відтінок значення):** казати
+**Мій приклад:** 
+
+
+=== skrive.md ===
+---
+date: 2026-12-16
+study_day: 2
+pos: verb
+topics: []
+synonyms: []
+forms: "-rskrevskrevet, præteritum participium brugt som foranstillet adjektiv:, skreven, eller, skrevet, skrevet, skrevne, skrevenellerskrevetskrevetskrevne"
+---
+# skrive (verb)
+
+**Вимова:** 
+![[skrive_verb_audio.mp3]]
+
+**Форми слова:** *-rskrevskrevet, præteritum participium brugt som foranstillet adjektiv:, skreven, eller, skrevet, skrevet, skrevne, skrevenellerskrevetskrevetskrevne*
+
+---
+**Переклад (і відтінок значення):** 
+**Мій приклад:** 
+
+
+=== spise/spise (noun).md ===
+---
+date: 2026-12-16
+study_day: 2
+pos: noun
+article: en
+topics: []
+synonyms: []
+forms: "-n, -r, -rne"
+---
+# en spise (noun)
+
+**Вимова:** 
+![[spise_noun_audio.mp3]]
+
+**Форми слова:** *-n, -r, -rne*
+
+---
+**Переклад (і відтінок значення):** Їжа, страва. Більш застаріле значення, урочисте.
+**Мій приклад:** 
+
+
+=== spise/spise (verb).md ===
+---
+date: 2026-12-16
+study_day: 2
+pos: verb
+topics: []
+synonyms: []
+forms: "-r, spiste, spist"
+---
+# spise (verb)
+
+**Вимова:** 
+![[spise_verb_audio.mp3]]
+
+**Форми слова:** *-r, spiste, spist*
+
+---
+**Переклад (і відтінок значення):** Їсти
+**Мій приклад:** 
+
+
+=== spørge.md ===
+---
+date: 2026-12-16
+study_day: 2
+pos: verb
+topics: []
+synonyms: []
+forms: -r, spurgte, spurgt
+---
+# spørge (verb)
+
+**Вимова:** 
+![[spørge_verb_audio.mp3]]
+
+**Форми слова:** *-r, spurgte, spurgt*
+
+---
+**Переклад (і відтінок значення):** запитувати
+**Мій приклад:** 
+
+
+=== tage.md ===
+---
+date: 2026-12-17
+study_day: 3
+pos: verb
+topics: []
+synonyms: []
+forms: "-r, tog, -t"
+---
+# tage (verb)
+
+**Вимова:** 
+![[tage_verb_audio.mp3]]
+
+**Форми слова:** *-r, tog, -t*
+
+---
+**Переклад (і відтінок значення):** 
+**Мій приклад:** 
+
+

@@ -1,17 +1,17 @@
 ---
-date: 2026-12-16
-study_day: 2
+date: 2026-12-17
+study_day: 3
 pos: verb
 topics: []
 synonyms: []
-forms: "-r, -de, -t"
+forms: "-r, tog, -t"
 ---
-# arbejde (verb)
+# tage (verb)
 
 **Вимова:** 
-![[arbejde_verb_audio.mp3]]
+![[tage_verb_audio.mp3]]
 
-**Форми слова:** *-r, -de, -t*
+**Форми слова:** *-r, tog, -t*
 
 ---
 **Переклад (і відтінок значення):** 
